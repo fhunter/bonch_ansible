@@ -314,6 +314,8 @@
       apt: name=apparmor state=absent
 
     - include_tasks: tasks/install_internet.yml
+    - include_tasks: tasks/limitsshaccess.yml
+    - include_tasks: tasks/deploy_firewall.yml
     - include_tasks: tasks/install_localca.yml
 #    - include_tasks: tasks/fix_access_mysql.yml
 #    - include_tasks: tasks/add_permission_read_logs_apache2.yml
